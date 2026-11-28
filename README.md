@@ -54,9 +54,9 @@
 
 <div align="center">
 
-[![GitHub](https://github.com/Bala-creator07)
-[![LinkedIn](https://www.linkedin.com/in/balahariharan-b-44aba9375)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balahariharan-b-44aba9375)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balahari.balamurugan@gmail.com)
 
 <br/>
 
